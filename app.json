@@ -1,0 +1,88 @@
+{
+  "expo": {
+    "name": "Maintenance Parc Informatique",
+    "slug": "maintenance-parc-informatique",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "maintenanceparcinformatique",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "cd.upl.maintenanceparcinformatique",
+      "icon": "./assets/expo.icon"
+    },
+    "android": {
+      "package": "cd.upl.maintenanceparcinformatique",
+      "blockedPermissions": [
+        "android.permission.WRITE_CONTACTS"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#208AEF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ],
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Autoriser Maintenance Parc Informatique à enregistrer un mémo vocal.",
+          "recordAudioAndroid": true,
+          "enableBackgroundPlayback": false,
+          "enableBackgroundRecording": false
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Autoriser Maintenance Parc Informatique à prendre des photos des équipements.",
+          "microphonePermission": "Autoriser Maintenance Parc Informatique à enregistrer un mémo vocal.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Autoriser Maintenance Parc Informatique à sélectionner un contact pour préremplir un technicien."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Autoriser Maintenance Parc Informatique à afficher la position du technicien sur la carte."
+        }
+      ],
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "googleMaps": {
+        "androidConfigured": false,
+        "iosConfigured": false
+      },
+      "router": {},
+      "eas": {
+        "projectId": "eb7b11e3-0f15-4353-a75f-1f97f96749d4"
+      }
+    }
+  }
+}
